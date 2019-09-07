@@ -2,7 +2,7 @@
 
 ## Overview
 
-This Wiki is developed for the [thinkum-sys fork][pkgsrc-thinkum-github] of the [NetBSD pkgsrc Git repository][pkgsrc-nb-github] at [GitHub][github].
+This Wiki is developed for the [thinkum-sys fork][pkgsrc-thinkum-github] of the [NetBSD pkgsrc ports system][pkgsrc-nb-github] at [GitHub][github].
 
 The pkgsrc system is described in [The pkgsrc guide][pkgsrc-guide], with further information available via [pkgsrc.org][pkgsrc-org]. NetBSD users may also wish to consult [The NetBSD Guide][nb-guide].
 
