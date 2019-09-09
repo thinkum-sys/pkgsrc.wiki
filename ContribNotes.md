@@ -2,7 +2,7 @@
 
 Description: _Some notes, in short form,_ concerning port maintenance and new port/pkg development 
 
-## The port `PLIST`
+## Pathnames, Ports, Prefixes, and Packages - the `PLIST`
 
 * `GENERATE_PLIST` - Synopsis: Generate a `PLIST` for build, from the list of files installed during _staging_
 * `PLIST` Files
@@ -40,6 +40,10 @@ Description: _Some notes, in short form,_ concerning port maintenance and new po
 * the `distinfo` file -- see also, `make distinfo`
 * patch file application, for the build system
 
+**Additional Remarks*
+
+Any pkg-patchfiles, such as may be provided under the `patches` subdirectory within a port system _port directory_, should be named with a syntax matching the prefix 'patch-' or the patch may be missed during `do-pkgsrc-patch`. 
+
 ## General Process
 
 * Fetch, Extract, Patch, Configure, Build, Stage, Package, Install
@@ -48,3 +52,7 @@ Description: _Some notes, in short form,_ concerning port maintenance and new po
 ## Testing Process
 
 [TBD]
+
+## Further Remarks
+
+* Installing the distsrc `COPYING` file - trivial to script
