@@ -90,6 +90,7 @@ Notes - Documentation in pkgsrc Source Components
 * Doxygen; PDF
 * Portable PDF annotations; Foxit PDF Reader for Linux
 * Documentation for Q/A and Support - Source Review; Development Sprints, _vis a vis_ Scrum Concepts; The Whiteboard; Change Management Systems and the Web
+* Concerning `compiler_commands.json` - Build EAR (BEAR), Ninja support, Meson (via Ninja); rtags; Code Coverage Analysis, API Review, and Source Review (Usage Cases)
 
 
 
