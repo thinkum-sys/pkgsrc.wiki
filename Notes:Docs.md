@@ -24,11 +24,13 @@ Notes - Documentation in pkgsrc Source Components
             * Note exiting work for cross-opsys building in AOSP [[developer.android.com][aosp-www]]
                 * Android as a specific subset of Linux platforms
                     * Linux Kernel
-                    * Software distribution managed principally via OEM Builds of the Android source code, _plus arbitrary vendor-specific libraries_
+                    * Software distribution (Android Platform) managed principally via OEM Builds of the Android source code, _plus arbitrary vendor-specific libraries_
+                        * NB: UI Features and Gen'l Systemization in Vendor/Other Android (Android Platform) Builds (Samsung/Other)
                         * TBD: OEM support (Samsung) for the Samsung Knox environment. Note also, Samsung's internal ODIN system for Android device imaging
                         * Vendor GPU support, Vendor peripheral support - assuming any Vendor Patches on the Linux kernel and/or Android _base system_ libraries
                         * Note specialized toolchain support for some vendor hardware platforms - Snapdragon, Exynos, etc.
-                    * Privilege Limitation with SE Linux for Android Packages
+                        * Note non-OEM builds i.e "Mods" - Cyanogen Mod; LineageOS; Other [Indemnification Clause Here]
+                    * Platform Concerns - Apps on Android - Privilege Limitation with SE Linux for Android Packages
                         * Standardization - POSIX 1003.1e, the Standard that Wasn't
                         * Privilege Limitation in BSD operating systems
                         * Solaris Zones (??)
