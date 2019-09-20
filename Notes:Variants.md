@@ -7,7 +7,7 @@ Towards a Concept of Variants in Software Component Builds with pkgsrc
     * The pkgsrc ports system - Introduction (refer to introduction section, in [Notes:Docs](./Notes:Docs))
         * Supplemental Concepts
             * **Port** as a _Build System Source_ Component, generally applicable as pursuant to software package _building_, software package _distribution_, installation, Q/A (NB, see also: Development support for pkgng in pkgsrc)
-            * **Package** as a generalized bundle of bytecode, system resource files, user-callable bytecode execuables and/or scripts, documentation resources, desktop presentational resources, ....
+            * **Package** as a generalized bundle of bytecode, system resource files, user-callable bytecode execuables and/or scripts, documentation resources, desktop presentational resources, ... and _packaging system resources_ (TBD: Variance for package system resources, in pkgsrc installations, if using pkgng)
     * Python Support in pkgsrc - Towards a Userspace Perspective
         * Python 2.7
         * Python 3.x
@@ -43,5 +43,31 @@ TBD - _May Vary by Compiler System_, referencing the general pattern development
 ## Additional Considerations
 
 * IDE Integration for pkgsrc builds
+    * Generalized Model - Concepts
+        * Build System - Services Model (Indep. to any single IDE Process)
+        * Build Process Model
+        * Component Model - pkgsrc
+        * Concerning the Dependency Graph
+            * Arc States - Tool Dependency, Build Dependency, Full/Run Dependency, Test Dependency
+            * Build Configuration as a Closure - Dependency Graph may change, for some configuration changes
+        * Local Data Storage
+            * Concept: Caching for invariant port metadata
+            * Concept: Caching for configuation-variant port metadata
+            * Concept: Caching for similar metadata, for build packages
+        * Generalized Site/Network Model
+            * Trivial Usage Case: Build to local fileystem, install from local filesystem - pathnames, filesystem permissions, etc.
+            * Less-Trivial Usage Case 1: Build to local repository, install from remote repository
+            * Less-Trivial Usage Case 2: Build to remote repository, install from remote repository
+            * Common Concerns for Remote Repository Management - Remote/Local Identity Management, Resource Usage, Configuration Management, Update Scheduling, Filesystem Mirroring and "Swap-Over," Towards Continuous Availability
+    * Build System Implementation - Concepts
+        * Scheduling and Application for Build System Processes
+        * Systems Management Frameworks - DRMAAv2 (NB: IDL, C reference impl, see also GNOME ORBit, TBD GSS-API support); Slurm WLM
+        * Container Frameworks on UNIX Systems - Hypervirt Container Environments (Bhyve, Xen); FreeBSD Jails and/or Linux LXC; Userspace Elements in Docker
+        * Build Processes and the UNIX Process Model
+            * Interacting with Build Processes
+                * Usage Case: Systems Analysis/Diagnosis on event of Build Failure
+                * Usage Case: Interactive Build Process Control
+             * Non-Interactive Build Processes
+    * "Scaling it Down, for Usability" - The Text Editor/Console Environment as an IDE
 * Change Management and the pkgsrc bmake(1) environment
 * Python at Google, Python at AOSP - `repo` and beyond
