@@ -42,6 +42,9 @@ TBD - _May Vary by Compiler System_, referencing the general pattern development
 
 ## Additional Considerations
 
+
+* Python in pkgsrc - Usage Cases
+    * Python integration for Calibre (`misc/calibre`)
 * IDE Integration for pkgsrc builds
     * Generalized Model - Concepts
         * Build System - Services Model (Indep. to any single IDE Process)
