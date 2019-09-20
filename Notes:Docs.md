@@ -80,7 +80,7 @@ Notes - Documentation in pkgsrc Source Components
 * `239fb91` [bsd.pkg.mk: Add optional include for site.pkg.mk](https://github.com/thinkum-sys/pkgsrc/commit/239fb919f5d87e5bd945d7acbda0f81df671ae99) as amended with [`5f4adec`](https://github.com/thinkum-sys/pkgsrc/commit/5f4adecd49296d21bd7613be0645abc4a45323e0)
     * The initial changeset's commit log describes how this patch may be integrated for establishing an automatic tool dependency onto `devel/gtexinfo` for ports that specify `USE_TOOLS += makeinfo`
     * The subsequent changeset comprises a cleanup on the former (NB: Delayed within the IDE git-stage integration)
-    * Tested with build of local pkgsrc-wip, [changeset `1183dcf`: sbcl-git: Add build options; Update Makefile and PLIST for latest src](https://github.com/thinkum-sys/pkgsrc-wip/commit/1183dcf4839a87f81e07717b29be125de5b63fb2) [[amended - trim whitespace](https://github.com/thinkum-sys/pkgsrc-wip/commit/de572e1e659a85032bdef07d70b1b2fc8716352e)][TBD/NeedsWork: Deriving the package version for `wip/sbcl-git` from/with scripting in the distsrc, while maintaining compatibility for specifications in `mk.conf`; FIXME set DISTNAME for `wip/sbcl-git`]
+    * Tested with build of local pkgsrc-wip, [changeset `1183dcf`: sbcl-git: Add build options; Update Makefile and PLIST for latest src](https://github.com/thinkum-sys/pkgsrc-wip/commit/1183dcf4839a87f81e07717b29be125de5b63fb2) [[amended - trim whitespace](https://github.com/thinkum-sys/pkgsrc-wip/commit/de572e1e659a85032bdef07d70b1b2fc8716352e)][[amendedd - versioning](https://github.com/thinkum-sys/pkgsrc-wip/commit/88e41c70e0ef7f5419df2b3a3c4ddc90b82ffc2a)]
 
 ----
 
