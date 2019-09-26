@@ -37,6 +37,17 @@
             * Kerberos, GSS API, and SASL (Admin; Userspace)
             * [...]
     * Topic: XDG common pathnames
+        * **Supplemental Topic: X11 in pkgsrc**
+            * Topic: The Modular X Window System in pkgsrc 
+                * Ed. NB, X11 development in OpenBSD
+            * Supplemental Topic: `X11_TYPE` in pkgsrc
+                * Supplemental Topic: `X11_TYPE == "native"`
+                    * cf. `pkgsrc:mk/defaults/mk.conf`
+                    * cf. `pkgsrc:mk/buildlink3/bsd.builtin.mk`
+                        * main description available here, for `PREFER_PKGSRC` or `PREFER_NATIVE` and correlated pksrc build parameters
+                    * Note also, pkgsrc/native dependencies supplemental to local `WITH_SYSROOT`
+                        * `pkgsrc:mk/pthread.builtin.mk`
+                        * `pkgsrc:mk/dlopen.builtin.mk`
     * Topic: DBus
     * Topic: Desktop Environments
         * Topic: Icon Files for Desktop Environments (NB: Glade)
