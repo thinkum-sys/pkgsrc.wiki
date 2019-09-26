@@ -71,6 +71,9 @@ Notes - Documentation in pkgsrc Source Components
         * pkgsrc `bsd.info.mk`
         * pkgsrc `bsd.man.mk`
         * [...]
+            * Texinfo
+                * `INFO_FILES` - Boolean yes/no build flag
+                * PKGPATH `devel/gtexinfo`
 
 
 ----
