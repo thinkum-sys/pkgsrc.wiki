@@ -41,10 +41,10 @@ script /usr/pkg/maint/build_log/build_$(bmake -D.MAKE.EXPAND_VARIABLES -V DISTNA
     PKG=$(bmake -D.MAKE.EXPAND_VARIABLES -V PKGBASE) && \
     PKG_F=$(bmake -D.MAKE.EXPAND_VARIABLES -V PKGFILE) && \
         { echo "#-- Delete ${PKG}"; \
-          pkg_delete -f $PKG && \
-          echo "#-- Install from $PKG_F" && \
+          pkg_delete -f ${PKG} && \
+          echo "#-- Install from ${PKG_F}" && \
           pkg_add ${PKG_F}; } && \
-     bmake clean
+     bmake clean'
 ~~~~
 
 ----
