@@ -29,11 +29,17 @@
         * Alternate configurations when building LLVM components under pkgsrc
             * CMake in LLVM builds
             * LLVM component dependencies; pkg component dependencies
-            * Features - rtlib/compiler-rt, linker/lld, stdlib/libc++, ... libunwind (GPL or LLVM), ...
+            * "Features" in Multi-Component LLVM Build Configuration: rtlib/compiler-rt, linker/lld, stdlib/libc++, ... libunwind (GPL or LLVM), ...
         * "Linkage Conflicts" 
             * Supplemental Topic: Host bytecode linker formats (ELF, COFF, ...)
-            * Linkage Conflicts and the and the runtime linker environment (SSL, zlib, ....) (context: host/sysroot)
-            * Linkage Conflicts and the and the compiler's linker environment (LLVM libc++ and/or GNU stdlib c++; LLVM rtlib; ...) (context: pkg-build filesystem)
+            * "Linkage" in the host runtime linker environment
+                * NB: SSL, zlib, ....
+                * Context: host/sysroot
+            * "Linkage" in the pkg compiler environment
+                * LLVM libc++ and/or GNU stdlib c++
+                * LLVM rtlib - general usage; Usage for analysis with clang and compiler-rt
+                * GPL libunwind or LLVM libunwind
+                * Context: pkg-build filesystem (typically, pursuant to installation for arbitrary bytecode, in the host/sysroot filesystem)
 * Toolchain Configuration for Builds
     * Genr'l Considerations
         * Concept: Host Toolchain
