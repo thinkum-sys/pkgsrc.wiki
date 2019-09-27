@@ -37,7 +37,7 @@ System Concerns
 **Code Snippet: Logged Build For Inline Update Under Single PKGPATH with FreeBSD script**
 ~~~~
 script /usr/pkg/maint/build_log/build_$(bmake -D.MAKE.EXPAND_VARIABLES -V DISTNAME)_$(date "+%FT%HM%z").log \
-    bash -c 'bmake clean build package ${BMAKE_ARGS} || exit $?; \
+    bash -c 'bmake ${BMAKE_OPTS} clean build package ${BMAKE_ARGS} || exit $?; \
     PKG=$(bmake -D.MAKE.EXPAND_VARIABLES -V PKGBASE) && \
     PKG_F=$(bmake -D.MAKE.EXPAND_VARIABLES -V PKGFILE) && \
         { echo "#-- Delete ${PKG}"; \
