@@ -51,10 +51,10 @@ script /usr/pkg/maint/build_log/build_$(bmake -D.MAKE.EXPAND_VARIABLES -V DISTNA
 
 ## Tools Environment - Code Snippets
 
-**Code Snippet: The `xscript` cmd v0.2**
+**Code Snippet: The `xscript` cmd v0.3**
 
 * A `script` for Non-FreeBSD Hosts - FreeBSD-like cmd syntax + verbose build information (using uname, pwd, date)
-* Shell-quoted output of the provided shell cmd, using GNU BASH `printf %q` extension for `printf(1)` (requires GNU bash)
+* Shell-quoted output of the provided shell cmd, using the GNU BASH internal `printf %q` cmd. in lieu of `printf(1)` (requires GNU bash)
 * Calls `${SCRIPT}` or by default, `nb-script`, in a sub-shell - via shell `exec`
 
 ~~~~
