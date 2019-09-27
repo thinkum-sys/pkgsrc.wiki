@@ -13,7 +13,7 @@ Genr'l Considerations
 System Concerns
 * Genr'l Considerations - System Concerns
     * The pkg _Base System_ Libraries (in effect - to borrow a term from genr'l BSD systems development)
-        * OpenSSL
+        * OpenSSL/Other SSL
         * zlib
         * [...]
         * C++ lib; libunwind (GPL or LLVM); ...
@@ -25,6 +25,7 @@ System Concerns
     * pkg development => nondeterministic system behaviors (build system, runtime system)
         * build failure during `configure`
         * build failure during `link`
+        * build failure during `package` (staged files & pkg `PLIST`)
         * pecularities after installation (bytecode linkage conflicts/other)
 * Genr'l Configuration Changes => Testing and Q/A
 * pkg Base System Configuration Changes (Some) => pkg system rebuild
