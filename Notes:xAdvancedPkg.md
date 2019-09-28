@@ -55,7 +55,8 @@ script /usr/pkg/maint/build_log/build_$(bmake -D.MAKE.EXPAND_VARIABLES -V DISTNA
 
 * A `script` for Non-FreeBSD Hosts - FreeBSD-like cmd syntax + verbose build information (using uname, pwd, date)
 * Shell-quoted output of the provided shell cmd, using the GNU BASH internal `printf %q` cmd. in lieu of `printf(1)` (requires GNU bash)
-* Calls `${SCRIPT}` or by default, `nb-script`, in a sub-shell - via shell `exec`
+* Calls `${SCRIPT}` or by default, `nb-script`, in a sub-shell - via shell `exec`\
+* Develpment: [`lscript`](https://github.com/thinkum-sys/mk_sysroot/blob/master/src/main/sh/sh_usr/lscript) at [`thinkum-sys/mk_sysroot`](https://github.com/thinkum-sys/mk_sysroot)
 
 ~~~~
 #!/usr/bin/env bash
