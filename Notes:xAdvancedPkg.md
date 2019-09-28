@@ -7,7 +7,7 @@ Genr'l Considerations
     * Differing cmdline syntax
     * Differing behaviors with regards to `${SHELL} -c`
     * Differing log output (header, footer lines)
-    * `nb-script` avl. in pkgsrc, `PKGPATH=devel/nbase`
+    * `nb-script` avl. in pkgsrc, `PKGPATH=sysutils/nbase`
 * The following "Code Snippets" **may not be suitable for updates to bmake**
 
 System Concerns
