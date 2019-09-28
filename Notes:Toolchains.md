@@ -46,6 +46,7 @@
         * Concept: pkgsrc Toolchain (i.e LLVM, GCC, or other toolchain built w/ pkgsrc)
     * compiler-mk in pkgsrc
     * ccache and the _build toolchain_
+    * Note: Hard-coded values in `libtool` (??) (one libtool per toolchain?)
 * Add'l Topics
     * Linkage Analysis for "Post-Build" - Reviewing `+BUILD_INFO` - pkg `REQUIRES` and pkg dependency specifications (See also, host bytecode formats; buildlink 3; `USE_NATIVE` and `USE_PKGSRC`)
     * Full-Lifecycle Analysis with LLVM Compiler Tools
