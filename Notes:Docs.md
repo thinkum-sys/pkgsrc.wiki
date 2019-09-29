@@ -68,12 +68,15 @@ Notes - Documentation in pkgsrc Source Components
                 * "Well Known" UNIX manual page sections (1..8)
                 * Additional UNIX manual page sections (tcl; PERL; ...)
     * Putting it Together for the Installation Host - documentation with pkgsrc in the host environment
-        * pkgsrc `bsd.info.mk`
-        * pkgsrc `bsd.man.mk`
+        * pkgsrc mk-files - `mk/tools/texinfo.mk`
+            * `USE_TOOLS+=makeinfo`
         * [...]
             * Texinfo
                 * `INFO_FILES` - Boolean yes/no build flag
                 * PKGPATH `devel/gtexinfo`
+        * Of some additional reference
+            * pkgsrc _system mk-files_ - `bsd.info.mk`
+            * pkgsrc _system mk-files_ - `bsd.man.mk`
 
 
 ----
